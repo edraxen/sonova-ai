@@ -26,9 +26,10 @@ export default function Home() {
         })
       });
 
-      if (!response.ok) {
-        throw new Error("La génération a échoué.");
-      }
+  if (!response.ok) {
+  const data = await response.json();
+  throw new Error(data.error || "Erreur inconnue");
+}
 
       const blob = await response.blob();
       setAudio(URL.createObjectURL(blob));

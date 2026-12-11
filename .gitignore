@@ -1,0 +1,9 @@
+.env
+.env.*
+!.env.example
+node_modules/
+.next/
+moteur-musical/
+ACE-Step-1.5/
+__pycache__/
+*.pyc

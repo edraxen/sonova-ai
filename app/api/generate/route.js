@@ -50,7 +50,6 @@ export async function POST(request) {
 
     if (!response.ok) {
       const error = await response.text();
-
       console.error("ElevenLabs error:", error);
 
       return Response.json(
@@ -69,7 +68,6 @@ export async function POST(request) {
           'attachment; filename="sonova-ai.mp3"'
       }
     });
-
   } catch (error) {
     console.error(error);
 
